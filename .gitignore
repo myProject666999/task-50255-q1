@@ -4,3 +4,11 @@
 *.key
 secrets/
 *.token
+
+# build artifacts
+/build/
+*.o
+*.a
+*.so
+__pycache__/
+*.pyc
